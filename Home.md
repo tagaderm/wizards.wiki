@@ -1,2 +1,3 @@
 Welcome to the wizards wiki!
-Now get out
+
+Now get out.
